@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; text-align: center; }
+        nav { background: #222; padding: 15px; }
+        nav a { color: white; margin: 0 10px; text-decoration: none; border-bottom: 2px solid transparent; }
+        nav a:hover { border-bottom: 2px solid #f1c40f; }
+        .content { background: white; width: 600px; margin: 50px auto; padding: 30px; border-radius: 10px; }
+        h1 { color: #f1c40f; }
+    </style>
+</head>
+<body>
+<nav>
+    <a href="{% url 'index' %}">Главная</a>
+    <a href="{% url 'about' %}">О нас</a>
+    <a href="{% url 'contacts' %}">Контакты</a>
+    <a href="{% url 'catalog' %}">Каталог</a>
+    <a href="{% url 'news' %}">Новости</a>
+</nav>
+<div class="content">
+    <h1>Каталог товаров</h1>
+    <ul style="list-style: none; padding: 0;">
+        <li>Товар №1</li>
+        <li>Товар №2</li>
+        <li>Товар №3</li>
+    </ul>
+</div>
+</body>
+</html>

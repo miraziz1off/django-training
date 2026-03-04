@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Новости</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; text-align: center; }
+        nav { background: #222; padding: 15px; }
+        nav a { color: white; margin: 0 10px; text-decoration: none; border-bottom: 2px solid transparent; }
+        nav a:hover { border-bottom: 2px solid #9b59b6; }
+        .content { background: white; width: 600px; margin: 50px auto; padding: 30px; border-radius: 10px; }
+        h1 { color: #9b59b6; }
+    </style>
+</head>
+<body>
+<nav>
+    <a href="{% url 'index' %}">Главная</a>
+    <a href="{% url 'about' %}">О нас</a>
+    <a href="{% url 'contacts' %}">Контакты</a>
+    <a href="{% url 'catalog' %}">Каталог</a>
+    <a href="{% url 'news' %}">Новости</a>
+</nav>
+<div class="content">
+    <h1>Последние новости</h1>
+    <p><b>Сегодня:</b> Мы успешно настроили 5 страниц на Django!</p>
+    <hr>
+    <p><b>Вчера:</b> Начало разработки проекта.</p>
+</div>
+</body>
+</html>
